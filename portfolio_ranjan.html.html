@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Your Name — Portfolio</title>
+  <style>
+    :root{
+      --bg:#0f172a;      /* slate-900 */
+      --panel:#111827;   /* gray-900 */
+      --text:#e5e7eb;    /* gray-200 */
+      --muted:#9ca3af;   /* gray-400 */
+      --accent:#22d3ee;  /* cyan-400 */
+      --accent2:#a78bfa; /* violet-400 */
+      --card:#0b1220;    /* darker panel */
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;line-height:1.6}
+    a{color:var(--accent);text-decoration:none}
+    a:hover{color:var(--accent2)}
+    img{max-width:100%;height:auto;display:block}
+
+    /* Layout */
+    .container{max-width:1100px;margin:0 auto;padding:0 1.25rem}
+    header{position:sticky;top:0;background:linear-gradient(180deg, rgba(15,23,42,.9), rgba(15,23,42,.7));backdrop-filter:saturate(1.2) blur(6px);border-bottom:1px solid #1f2937;z-index:50}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:.85rem 0}
+    .nav .brand{font-weight:700;letter-spacing:.2px}
+    .nav .links{display:flex;gap:1rem}
+    .nav .links a{padding:.4rem .6rem;border-radius:.4rem}
+    .nav .links a:hover{background:#0b1220}
+
+    /* Hero */
+    .hero{padding:4.5rem 0 3rem}
+    .hero-inner{display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center}
+    .badge{display:inline-block;background:#0b1220;border:1px solid #1f2937;color:var(--muted);padding:.35rem .6rem;border-radius:999px;font-size:.8rem}
+    h1{font-size:clamp(1.8rem, 4vw, 3rem);margin:.8rem 0}
+    .lead{color:var(--muted);max-width:60ch}
+    .cta{margin-top:1.25rem;display:flex;gap:.8rem}
+    .btn{display:inline-flex;align-items:center;gap:.5rem;padding:.6rem .9rem;border-radius:.6rem;border:1px solid #1f2937;background:#0b1220;color:var(--text);font-weight:600}
+    .btn.primary{background:linear-gradient(135deg, var(--accent), var(--accent2));color:#0b1220;border:none}
+    .btn:hover{filter:brightness(1.1)}
+
+    /* Sections */
+    section{padding:2.5rem 0;border-top:1px solid #1f2937}
+    h2{font-size:1.4rem;margin:0 0 1rem}
+    .muted{color:var(--muted)}
+
+    /* About */
+    .about{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}
+    .card{background:var(--card);border:1px solid #1f2937;border-radius:.8rem;padding:1rem}
+
+    /* Skills */
+    .skills{display:flex;flex-wrap:wrap;gap:.6rem}
+    .chip{background:#0b1220;border:1px solid #1f2937;color:#cbd5e1;padding:.4rem .6rem;border-radius:.6rem;font-size:.9rem}
+
+    /* Projects */
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+    .project{background:var(--card);border:1px solid #1f2937;border-radius:.8rem;overflow:hidden;display:flex;flex-direction:column}
+    .project .thumb{aspect-ratio:16/9;background:#0b1220;display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:.9rem}
+    .project .body{padding:1rem}
+    .project h3{margin:.2rem 0 .4rem;font-size:1.05rem}
+    .project .tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.4rem}
+    .tag{font-size:.8rem;color:#9ca3af;border:1px dashed #1f2937;padding:.2rem .5rem;border-radius:.5rem}
+
+    /* Contact */
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+    .list{display:flex;flex-direction:column;gap:.6rem}
+    .item{display:flex;align-items:center;gap:.6rem}
+
+    /* Footer */
+    footer{padding:2rem 0;border-top:1px solid #1f2937;color:#94a3b8;font-size:.9rem}
+
+    /* Responsive */
+    @media (max-width: 900px){
+      .hero-inner,.about,.grid,.contact-grid{grid-template-columns:1fr}
+      .nav .links{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">Ranjan Pandey</div>
+      <nav class="links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-inner">
+        <div>
+          <span class="badge">Designer · Developer · Problem-solver</span>
+          <h1>Crafting clean, human-centered experiences</h1>
+          <p class="lead">I build performant interfaces and thoughtful systems. Below are selected projects and capabilities. I’m open to freelance and full-time opportunities.</p>
+          <div class="cta">
+            <a class="btn primary" href="#projects">View projects</a>
+            <a class="btn" href="#contact">Get in touch</a>
+          </div>
+        </div>
+        <div class="card">
+          <h2>Snapshot</h2>
+          <p class="muted">Based in Sadar, UP, India. Passionate about accessibility, performance, and purposeful aesthetics.</p>
+          <ul>
+            <li><strong>Experience:</strong> 3+ years</li>
+            <li><strong>Focus:</strong> Frontend, UI/UX, Branding</li>
+            <li><strong>Stack:</strong> HTML, CSS, JS, React</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+      <h2>About</h2>
+      <div class="about">
+        <div class="card">
+          <p>I’m a multidisciplinary professional who enjoys simplifying complexity. My work blends design clarity with engineering rigor to deliver accessible, scalable products.</p>
+        </div>
+        <div class="card">
+          <p class="muted">Outside of work: long walks, photography, and tinkering with performance tooling.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="skills">
+        <span class="chip">HTML</span>
+        <span class="chip">CSS</span>
+        <span class="chip">JavaScript</span>
+        <span class="chip">React</span>
+        <span class="chip">Node.js</span>
+        <span class="chip">Figma</span>
+        <span class="chip">Tailwind</span>
+        <span class="chip">Accessibility (a11y)</span>
+        <span class="chip">Performance</span>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+      <h2>Selected projects</h2>
+      <div class="grid">
+        <article class="project">
+          <div class="thumb">Project thumbnail</div>
+          <div class="body">
+            <h3>Landing page redesign</h3>
+            <p class="muted">Conversion-focused redesign with improved information architecture and accessibility.</p>
+            <div class="tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">A/B testing</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="thumb">Project thumbnail</div>
+          <div class="body">
+            <h3>Dashboard UI</h3>
+            <p class="muted">Modular components, theming, and responsive layout for complex data workflows.</p>
+            <div class="tags">
+              <span class="tag">React</span>
+              <span class="tag">Design system</span>
+              <span class="tag">Accessibility</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="thumb">Project thumbnail</div>
+          <div class="body">
+            <h3>Brand identity kit</h3>
+            <p class="muted">Logo, typography, and visual language aligned with product values.</p>
+            <div class="tags">
+              <span class="tag">Figma</span>
+              <span class="tag">Branding</span>
+              <span class="tag">Guidelines</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="contact-grid">
+        <div class="card">
+          <p>Want to collaborate or just say hi? Drop a line.</p>
+          <form action="#" method="post">
+            <label>
+              <span>Name</span>
+              <input type="text" name="name" placeholder="Your name" style="width:100%;padding:.6rem;border-radius:.5rem;border:1px solid #1f2937;background:#0b1220;color:#e5e7eb;margin:.4rem 0">
+            </label>
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" placeholder="you@example.com" style="width:100%;padding:.6rem;border-radius:.5rem;border:1px solid #1f2937;background:#0b1220;color:#e5e7eb;margin:.4rem 0">
+            </label>
+            <label>
+              <span>Message</span>
+              <textarea name="message" rows="4" placeholder="Tell me about your project" style="width:100%;padding:.6rem;border-radius:.5rem;border:1px solid #1f2937;background:#0b1220;color:#e5e7eb;margin:.4rem 0"></textarea>
+            </label>
+            <button class="btn primary" type="submit">Send message</button>
+          </form>
+        </div>
+        <div class="list">
+          <div class="item">
+            <strong>Email:</strong> <a href="rp9066192@gmail.com">rp9066192@gmail.com</a>
+          </div>
+          <div class="item">
+            <strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/engineer-ranjan-pandey">https://www.linkedin.com/in/engineer-ranjan-pandey </a>
+          </div>
+          <div class="item">
+            <strong>GitHub:</strong> <a href="https://github.com/ranjan2303">https://github.com/ranjan2303</a>
+          </div>
+          <div class="item">
+            <strong>Location:</strong> Greater Noida , UP , INDIA
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>  
+    <div class="container">
+      © <span id="year"></span> Your Name. All rights reserved.
+    </div>
+  </footer>
+
+  <script>
+    // Set year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
